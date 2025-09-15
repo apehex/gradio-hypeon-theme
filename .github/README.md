@@ -11,7 +11,7 @@
 
 To use this theme, set `theme='apehex/hypeon'` in `gr.Blocks()` or `gr.Interface()`.
 
-You can append an `@` and a semantic version expression, e.g. @>=1.0.0,<2.0.0 to pin to a given version of this theme.
+You can append an `@` and a semantic version expression, e.g. `@>=1.0.0,<2.0.0` to pin to a given version of this theme.
 
 ## License
 
